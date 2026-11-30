@@ -25,11 +25,13 @@ class CustomCardTipo2 extends StatelessWidget {
             fit: BoxFit.cover,
             fadeInDuration: Duration(milliseconds: 1000),
           ),
-          Container(
-            alignment: AlignmentDirectional.centerEnd,
-            padding: EdgeInsets.only(top: 10, bottom: 10, right: 10),
-            child: Text( nombre ?? 'Perro desconocido' )
-          )
+          if( nombre != null)
+            Container(
+              alignment: AlignmentDirectional.centerEnd,
+              padding: EdgeInsets.only(top: 10, bottom: 10, right: 10),
+              child: Text( nombre ?? 'Perro desconocido' )
+            )
+
         ],
       ),
     );

@@ -17,7 +17,7 @@ class CardScreen extends StatelessWidget {
         children: [
           CustomCardTipo1(),
           SizedBox(height: 10,),
-          CustomCardTipo2(nombre: 'San Bernando', imageUrl: 'https://i.redd.it/s2qbjo13ju1d1.jpg',),
+          CustomCardTipo2(imageUrl: 'https://i.redd.it/s2qbjo13ju1d1.jpg',),
           SizedBox(height: 10,),
           CustomCardTipo2(nombre: 'Perro salchicha', imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/MiniDachshund1_wb.jpg',),
           SizedBox(height: 10,),
