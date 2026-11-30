@@ -3,8 +3,9 @@ import 'package:flutter/material.dart';
 class CustomCardTipo2 extends StatelessWidget {
 
   final String imageUrl;
+  final String? nombre;
 
-  const CustomCardTipo2({super.key, required this.imageUrl});
+  const CustomCardTipo2({super.key, required this.imageUrl, this.nombre});
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +28,7 @@ class CustomCardTipo2 extends StatelessWidget {
           Container(
             alignment: AlignmentDirectional.centerEnd,
             padding: EdgeInsets.only(top: 10, bottom: 10, right: 10),
-            child: Text('San Bernardo')
+            child: Text( nombre ?? 'Perro desconocido' )
           )
         ],
       ),
