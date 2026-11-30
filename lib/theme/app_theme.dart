@@ -18,6 +18,20 @@ class AppTheme {
             backgroundColor: Colors.green.withValues(alpha: 0.15),
             foregroundColor: primary,
           )
+        ),
+
+        floatingActionButtonTheme: FloatingActionButtonThemeData(
+          backgroundColor: primary,
+        ),
+
+        elevatedButtonTheme: ElevatedButtonThemeData(
+          style: ElevatedButton.styleFrom(
+            backgroundColor: primary,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadiusGeometry.zero
+            )
+
+          )
         )
       );
 
