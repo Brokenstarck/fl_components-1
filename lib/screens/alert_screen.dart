@@ -11,6 +11,7 @@ class AlertScreen extends StatelessWidget {
       builder: (context){
         return AlertDialog(
           title: Text('Alerta'),
+          shape: RoundedRectangleBorder( borderRadius: BorderRadiusDirectional.circular(10)),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
