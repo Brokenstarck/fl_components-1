@@ -6,12 +6,25 @@ class AlertScreen extends StatelessWidget {
 
   void displayDialog(BuildContext context){
     showDialog(
-      //barrierDismissible: true,
+      barrierDismissible: false,
       context: context, 
       builder: (context){
         return AlertDialog(
           title: Text('Alerta'),
-          content: Text('Este es el contenido del mensaje de alerta'),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text('Este es el contenido del mensaje de alerta'),
+              SizedBox( height: 20,),
+              FlutterLogo( size: 100,)
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context), 
+              child: Text('Cancelar')
+            )
+          ],
         );
       }
     );
