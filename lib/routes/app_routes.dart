@@ -12,6 +12,7 @@ class AppRoutes {
     MenuOption(route: 'alert', icon: Icons.add_alert_outlined, name: 'Alerta', screen: AlertScreen()),
     MenuOption(route: 'card', icon: Icons.card_giftcard_outlined, name: 'Tarjetas (cards)', screen: CardScreen()),
     MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar', screen: AvatarScreen()),
+    MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: AnimatedScreen()),
   ];
 
   static Map<String, Widget Function(BuildContext)> getAppRoutes(){
