@@ -1,9 +1,16 @@
 import 'package:flutter/material.dart';
 
 class CustomTextFormField extends StatelessWidget {
-  const new({
-    super.key,
-  });
+
+  final String? hintText;
+  final String? labelText;
+  final String? helperText;
+  final IconData? suffixIcon;
+  final IconData? icon;
+  
+  const CustomTextFormField({
+    Key? key, this.hintText, this.labelText, this.helperText, this.suffixIcon, this.icon,
+  }) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
