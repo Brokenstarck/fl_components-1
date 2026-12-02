@@ -14,6 +14,7 @@ class AppRoutes {
     MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar', screen: AvatarScreen()),
     MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: AnimatedScreen()),
     MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Formularios: Inputs', screen: InputsScreen()),
+    MenuOption(route: 'slider', icon: Icons.slideshow_rounded, name: 'Sliders & Checks', screen: SliderScreen()),
   ];
 
   static Map<String, Widget Function(BuildContext)> getAppRoutes(){
