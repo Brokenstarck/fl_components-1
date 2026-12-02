@@ -13,6 +13,7 @@ class AppRoutes {
     MenuOption(route: 'card', icon: Icons.card_giftcard_outlined, name: 'Tarjetas (cards)', screen: CardScreen()),
     MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar', screen: AvatarScreen()),
     MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: AnimatedScreen()),
+    MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Formularios: Inputs', screen: InputsScreen()),
   ];
 
   static Map<String, Widget Function(BuildContext)> getAppRoutes(){
