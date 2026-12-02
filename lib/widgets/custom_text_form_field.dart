@@ -7,9 +7,11 @@ class CustomTextFormField extends StatelessWidget {
   final String? helperText;
   final IconData? suffixIcon;
   final IconData? icon;
+  final TextInputType? keyboardType;
+  final bool obscureText;
   
   const CustomTextFormField({
-    Key? key, this.hintText, this.labelText, this.helperText, this.suffixIcon, this.icon,
+    Key? key, this.hintText, this.labelText, this.helperText, this.suffixIcon, this.icon, this.keyboardType, this.obscureText=false,
   }) : super(key: key);
 
   @override
@@ -18,6 +20,8 @@ class CustomTextFormField extends StatelessWidget {
       autofocus: true,
       //initialValue: 'Nombre',
       textCapitalization: TextCapitalization.words,
+      keyboardType: keyboardType,
+      obscureText: obscureText,
       onChanged: (value) {
         print('value: $value');
       },
@@ -27,12 +31,12 @@ class CustomTextFormField extends StatelessWidget {
       },
       autovalidateMode: AutovalidateMode.onUserInteraction,
       decoration: InputDecoration(
-        hintText: 'Introduzca su nombre',
-        labelText: 'Nombre',
-        helperText: 'Solo letras',
-        suffixIcon: Icon(Icons.people_outline),
+        hintText: hintText,
+        labelText: labelText,
+        helperText: helperText,
+        suffixIcon: Icon(suffixIcon),
         //prefixIcon: Icon(Icons.person_outline),
-        icon: Icon(Icons.person_outline),
+        icon: Icon(icon),
       ),
     );
   }
