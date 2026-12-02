@@ -63,7 +63,21 @@ class InputsScreen extends StatelessWidget {
                 formProperty: 'password', 
                 formValues: formValues,
               ),
-              
+              SizedBox(height: 25),
+              DropdownButtonFormField(
+                initialValue: 'usuario',
+                items: [
+                  DropdownMenuItem(child: Text('Usuario'), value: 'usuario'),
+                  DropdownMenuItem(child: Text('Editor'), value: 'editor'),
+                  DropdownMenuItem(child: Text('Programador'), value: 'programador'),
+                  DropdownMenuItem(child: Text('Admin'), value: 'admin'),
+                ], 
+                onChanged:(value) {
+                  print(value);
+                  formValues['role'] = value ?? 'usuario';
+                },
+              ),
+
               SizedBox(height: 50),
               ElevatedButton(
                 onPressed: (){
