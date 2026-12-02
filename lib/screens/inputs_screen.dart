@@ -33,13 +33,17 @@ class InputsScreen extends StatelessWidget {
                 labelText: 'Nombre de usuario',
                 helperText: 'Solo letras',
                 suffixIcon: Icons.people_outline,
-                icon: Icons.person_2_outlined,
+                icon: Icons.person_2_outlined, 
+                formProperty: 'nombre', 
+                formValues: formValues,
               ),
               SizedBox(height: 25),
               CustomTextFormField(
                 hintText: 'Apellidos',
                 labelText: 'Apellidos de usuario',
-                icon: Icons.person_4_sharp,
+                icon: Icons.person_4_sharp, 
+                formProperty: 'apellidos', 
+                formValues: formValues,
               ),
               SizedBox(height: 25),
               CustomTextFormField(
@@ -47,6 +51,8 @@ class InputsScreen extends StatelessWidget {
                 labelText: 'E-Mail de usuario',
                 icon: Icons.email_outlined,
                 keyboardType: TextInputType.emailAddress,
+                formProperty: 'email', 
+                formValues: formValues,
               ),
               SizedBox(height: 25),
               CustomTextFormField(
@@ -54,6 +60,8 @@ class InputsScreen extends StatelessWidget {
                 labelText: 'Contraseña de usuario',
                 icon: Icons.lock,
                 obscureText: true,
+                formProperty: 'password', 
+                formValues: formValues,
               ),
               
               SizedBox(height: 50),
