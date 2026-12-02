@@ -7,6 +7,17 @@ class InputsScreen extends StatelessWidget {
   
   @override
   Widget build(BuildContext context) {
+
+    final myFormKey = GlobalKey<FormState>();
+
+    final Map<String, String> formValues = {
+      'nombre':     'Jason',
+      'apellidos':  'Duval',
+      'email':      'jason@gta.com',
+      'password':   'ilovelucia',
+      'role':       'usuario'  
+    };
+
     return Scaffold(
       appBar: AppBar(
         title: Text('Formularios: Inputs'),
@@ -14,6 +25,7 @@ class InputsScreen extends StatelessWidget {
       body: SingleChildScrollView(
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10),
          child: Form(
+          key: myFormKey,
            child: Column(
             children: [
               CustomTextFormField(
@@ -47,7 +59,14 @@ class InputsScreen extends StatelessWidget {
               SizedBox(height: 50),
               ElevatedButton(
                 onPressed: (){
-           
+
+                  FocusScope.of(context).requestFocus(FocusNode());
+
+                  if(!myFormKey.currentState!.validate()){
+                    print('Formulario no valido');
+                    return;
+                  }
+                  print(formValues);
                 }, 
                 child: SizedBox(
                   width: double.infinity,
