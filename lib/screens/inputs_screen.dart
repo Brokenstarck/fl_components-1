@@ -16,7 +16,7 @@ class InputsScreen extends StatelessWidget {
           children: [
             TextFormField(
               autofocus: true,
-              //initialValue: 'Jason Duval',
+              //initialValue: 'Nombre',
               textCapitalization: TextCapitalization.words,
               onChanged: (value) {
                 print('value: $value');
@@ -26,6 +26,20 @@ class InputsScreen extends StatelessWidget {
                   return 'Mínimo 3 caracteres';
               },
               autovalidateMode: AutovalidateMode.onUserInteraction,
+              decoration: InputDecoration(
+                hintText: 'Introduzca su nombre',
+                labelText: 'Nombre',
+                helperText: 'Solo letras',
+                suffixIcon: Icon(Icons.people_outline),
+                //prefixIcon: Icon(Icons.person_outline),
+                icon: Icon(Icons.person_outline),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.only(
+                    bottomLeft: Radius.circular(20),
+                    topRight: Radius.circular(20),
+                  )
+                )
+              ),
             )
           ],
          )
