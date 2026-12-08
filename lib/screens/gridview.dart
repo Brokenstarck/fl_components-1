@@ -12,7 +12,7 @@ class Organizaviajescreen extends StatelessWidget {
         title: Row(
           children: [
             Text(
-              'IBERIA',
+              'Hola',
               style: TextStyle(
                 color: Colors.red,
                 fontSize: 30,
@@ -35,33 +35,33 @@ class Organizaviajescreen extends StatelessWidget {
           children: [
             CustomCardTipo1(
               icon: Icons.chat_bubble_outline_rounded,
-              titulo: 'Prensa Digital',
-              descripcion: 'Tus periódicos y revistas favoritas',
+              titulo: 'titulo1',
+              descripcion: 'descripcion',
             ),
             CustomCardTipo1(
               icon: Icons.chat_bubble,
-              titulo: 'iBot',
-              descripcion: 'Tu asistente virtual, ¿en qué puedo ayudarte?',
+              titulo: 'titulo2',
+              descripcion: 'descripcion',
             ),
             CustomCardTipo1(
               icon: Icons.bed,
-              titulo: 'Hoteles',
-              descripcion: 'Desplázate con total libertad',
+              titulo: 'titulo3',
+              descripcion: 'descripcion',
             ),
             CustomCardTipo1(
               icon: Icons.car_rental,
-              titulo: 'Coches',
-              descripcion: 'Desplázate con total libertad',
+              titulo: 'titulo4',
+              descripcion: 'descripcion',
             ),
             CustomCardTipo1(
               icon: Icons.airplane_ticket,
-              titulo: 'Tarjetas de embarque',
-              descripcion: 'Todas sus tarjetas en un solo lugar',
+              titulo: 'titulo4',
+              descripcion: 'descripcion',
             ),
             CustomCardTipo1(
               icon: Icons.badge_rounded,
-              titulo: 'BoB',
-              descripcion: 'Recogida de equipaje a domicilio',
+              titulo: 'titulo',
+              descripcion: 'descripcion',
             ),
           ],
         ),

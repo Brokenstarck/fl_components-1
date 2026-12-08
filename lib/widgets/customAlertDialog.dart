@@ -27,7 +27,7 @@ class CustomAlertDialog extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-            Text('IBERIA',textAlign: TextAlign.center,style: TextStyle(
+            Text('Alerta',textAlign: TextAlign.center,style: TextStyle(
             
             fontSize: 34, 
             fontWeight: FontWeight.bold, ),),

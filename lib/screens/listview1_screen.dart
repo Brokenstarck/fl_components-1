@@ -9,9 +9,11 @@ class ListviewScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        automaticallyImplyActions: false,
         title: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [Text('Bienvenido/a'), Icon(Icons.person_2_rounded)],
+          children: [Text('Bienvenido/a'), Icon(Icons.person_2_rounded)
+          ],
         ),
       ),
       body: Card(
@@ -19,14 +21,14 @@ class ListviewScreen extends StatelessWidget {
           children: [
             ListTile(
               leading: Icon(Icons.hotel),
-              title: Text('RESERVAS'),
+              title: Text('DESABILITADO'),
               trailing: Icon(Icons.arrow_forward_ios),
               onTap: () {
                 showDialog(
                   context: context,
                   builder: (context) => CustomAlertDialog(
                     title: 'Aviso',
-                    content: 'El sistema de reservas está deshabilitado en estos momentos.',
+                    content: ' deshabilitados.',
                     image: 'assets/images/logo.png',
                   ),
                 );
@@ -34,13 +36,13 @@ class ListviewScreen extends StatelessWidget {
             ),
             ListTile(
               leading: Icon(Icons.card_membership),
-              title: Text('ORGANIZA TU VIAJE'),
+              title: Text('Sitio1'),
               trailing: Icon(Icons.arrow_forward_ios),
               onTap: () {},
             ),
             ListTile(
               leading: Icon(Icons.museum),
-              title: Text('ESPACIOS CULTURALES'),
+              title: Text('Sitio2'),
               trailing: Icon(Icons.arrow_forward_ios),
               onTap: () {},
             ),

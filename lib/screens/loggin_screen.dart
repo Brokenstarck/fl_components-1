@@ -3,8 +3,8 @@ import 'package:fl_components/theme/app_theme.dart';
 import 'package:fl_components/widgets/widgets.dart';
 import 'package:fl_components/screens/screens.dart';
 
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+class LogginScreen extends StatelessWidget {
+  const LogginScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +18,7 @@ class HomeScreen extends StatelessWidget {
       body: Column(
         children: [
           Text(
-            'Hola le damos la bienvenida a Iberia',
+            'Hola le damos la bienvenida ',
             textAlign: TextAlign.center,
             style: TextStyle(
               color: AppTheme.secondary,
@@ -45,7 +45,7 @@ class HomeScreen extends StatelessWidget {
                 CustomTextFormField(
                   formProperty: 'email',
                   formValues: {},
-                  hintText: 'Email o Número de Iberia Club',
+                  hintText: 'Email ',
 
                   keyboardType: TextInputType.emailAddress,
                 ),
@@ -101,7 +101,7 @@ class HomeScreen extends StatelessWidget {
               children: [
                 Icon(Icons.person, color: AppTheme.primary),
                 Text(
-                  '¿Quieres disfrutar de las ventajas de pertenecer a Iberia?',
+                  '¿?',
                   textAlign: TextAlign.center,
                   style: TextStyle(color: AppTheme.primaryText, fontSize: 16),
                 ),

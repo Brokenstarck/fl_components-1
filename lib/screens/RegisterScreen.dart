@@ -133,10 +133,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       borderRadius: BorderRadius.zero,
                     ),
                   ),
-                  onPressed: () {
-                    // Aquí mantenemos tu validación
+                  onPressed: (){
                   },
-                  child: Text('Regístrate en Iberia Club'),
+                  child: Text('Regístrate'),
                 ),
               ),
             ],
