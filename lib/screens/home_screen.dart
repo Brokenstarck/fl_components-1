@@ -9,7 +9,6 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        
         title: const Text('Componentes de Flutter'),
         //backgroundColor: Colors.blue,
       ),
@@ -17,7 +16,7 @@ class HomeScreen extends StatelessWidget {
         itemBuilder: (context, index) => ListTile(
           leading: Icon(AppRoutes.MenuOptions[index].icon),
           title: Text(AppRoutes.MenuOptions[index].name),
-          
+
           onTap: () {
             //final route = MaterialPageRoute(builder: (context) => Listview1Screen());
             Navigator.pushNamed(context, AppRoutes.MenuOptions[index].route);
@@ -25,7 +24,7 @@ class HomeScreen extends StatelessWidget {
         ),
         separatorBuilder: (context, index) => Divider(),
         itemCount: AppRoutes.MenuOptions.length,
-              ),
+      ),
     );
   }
 }

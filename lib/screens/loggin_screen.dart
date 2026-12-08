@@ -15,35 +15,38 @@ class HomeScreen extends StatelessWidget {
         centerTitle: true,
         backgroundColor: AppTheme.secondary,
       ),
-      body:Column(
+      body: Column(
         children: [
-          
-          Text('Hola le damos la bienvenida a Iberia',
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            color: AppTheme.secondary,
-            fontSize: 34, 
-            fontWeight: FontWeight.bold
-            )
+          Text(
+            'Hola le damos la bienvenida a Iberia',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: AppTheme.secondary,
+              fontSize: 34,
+              fontWeight: FontWeight.bold,
             ),
-          SizedBox(height: 25,),
-          Text('iniciar sesión', style: TextStyle(color: AppTheme.primary, fontSize: 20, fontWeight: FontWeight.bold)),
-           Container(
+          ),
+          SizedBox(height: 25),
+          Text(
+            'iniciar sesión',
+            style: TextStyle(
+              color: AppTheme.primary,
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          Container(
             padding: EdgeInsets.all(AppTheme.padding),
             margin: EdgeInsets.all(AppTheme.padding),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              
-            ),
-          
+            decoration: BoxDecoration(color: Colors.white),
+
             child: Column(
               children: [
-                
                 CustomTextFormField(
                   formProperty: 'email',
                   formValues: {},
                   hintText: 'Email o Número de Iberia Club',
-                  
+
                   keyboardType: TextInputType.emailAddress,
                 ),
                 CustomTextFormField(
@@ -58,83 +61,74 @@ class HomeScreen extends StatelessWidget {
                   width: double.infinity,
                   height: 45,
                   child: ElevatedButton(
-                  onPressed:null
-                  // Acción de iniciar sesión
-                  ,
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.red,
-                    foregroundColor: Colors.white,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.zero,
+                    onPressed: null,
+                    // Acción de iniciar sesión
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.red,
+                      foregroundColor: Colors.white,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.zero,
+                      ),
                     ),
-                  ),
-                  child: Text('Iniciar sesión'),
+                    child: Text('Iniciar sesión'),
                   ),
                 ),
-                  
-                
+
                 TextButton(
-                  onPressed:null,
+                  onPressed: null,
                   child: Text('¿Ha olvidado su contraseña?'),
                 ),
-              ]
+              ],
             ),
-           ),
-           Row(
+          ),
+          Row(
             mainAxisAlignment: MainAxisAlignment.center,
-             children: [
-               TextButton(
-                onPressed:(){
-                  
-                },
+            children: [
+              TextButton(
+                onPressed: () {},
                 child: Text('Continuar como invitado'),
-                style: TextButton.styleFrom(
-                foregroundColor: Colors.white,
-                ),
-                ),Icon(Icons.arrow_circle_right, color: Colors.white,)
-             ],
-           ),
-           Container(
+                style: TextButton.styleFrom(foregroundColor: Colors.white),
+              ),
+              Icon(Icons.arrow_circle_right, color: Colors.white),
+            ],
+          ),
+          Container(
             padding: EdgeInsets.all(AppTheme.padding),
             margin: EdgeInsets.all(AppTheme.padding),
-            decoration: BoxDecoration(
-              color: Colors.white,
-            ),
+            decoration: BoxDecoration(color: Colors.white),
 
             child: Column(
               children: [
-                Icon(Icons.person,color: AppTheme.primary,),
+                Icon(Icons.person, color: AppTheme.primary),
                 Text(
-                    '¿Quieres disfrutar de las ventajas de pertenecer a Iberia?',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(color: AppTheme.primaryText,fontSize: 16,),
-                    ),
+                  '¿Quieres disfrutar de las ventajas de pertenecer a Iberia?',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: AppTheme.primaryText, fontSize: 16),
+                ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Row(
                       children: [
                         TextButton(
-                          onPressed:() {
-                          Navigator.push(
-                            context,
-                          MaterialPageRoute(
-                          builder: (context) => RegisterScreen(),
-                            ),
-                          );
+                          onPressed: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => RegisterScreen(),
+                              ),
+                            );
                           },
                           child: Text('Regístrate'),
-                          ),
-                        Icon(Icons.arrow_forward,color: AppTheme.primary,)
+                        ),
+                        Icon(Icons.arrow_forward, color: AppTheme.primary),
                       ],
                     ),
                   ],
                 ),
-              ]
-             
+              ],
             ),
-           )
-
+          ),
         ],
       ),
     );

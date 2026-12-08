@@ -33,7 +33,7 @@ class Organizaviajescreen extends StatelessWidget {
             mainAxisSpacing: 10,
           ),
           children: [
-            CustomCardTipo3(
+            CustomCardTipo1(
               icon: Icons.chat_bubble_outline_rounded,
               titulo: 'Prensa Digital',
               descripcion: 'Tus periódicos y revistas favoritas',
