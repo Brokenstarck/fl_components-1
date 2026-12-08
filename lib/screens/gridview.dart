@@ -2,8 +2,8 @@ import 'package:fl_components/widgets/custom_card_tipo_3.dart';
 import 'package:flutter/material.dart';
 import 'package:fl_components/widgets/widgets.dart';
 
-class Organizaviajescreen extends StatelessWidget {
-  const Organizaviajescreen({Key? key}) : super(key: key);
+class Gridview extends StatelessWidget {
+  const Gridview({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
